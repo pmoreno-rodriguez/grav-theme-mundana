@@ -58,8 +58,12 @@ class Mundana extends Theme
     /**
      * Register custom shortcode
      */
-    public function onShortcodeHandlers()
+    public function onShortcodeHandlers(): void
     {
+        if (!isset($this->grav['shortcode'])) {
+            return;
+        }
+
         $this->grav['shortcode']->registerAllShortcodes(__DIR__ . '/shortcodes');
     }
 

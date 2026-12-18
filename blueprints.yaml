@@ -24,7 +24,7 @@ compatibility:
     - '2.0'
 
 form:
-  validation: loose
+  validation: false
 
   fields:
     tabs:

@@ -15,7 +15,7 @@ https://github.com/pmoreno-rodriguez/grav-theme-mundana
 {% set theme_config = attribute(config.themes, config.system.pages.theme) %}
 
 {# SET DEFAULT GRAV LANGUAGE #}
-{% set lang = grav.language.getActive ?: grav.config.site.default_lang %}
+{% set lang = grav.language.getLanguage ?: grav.config.site.default_lang %}
 
 {# Tile settings #}
 {% set page_title = page.title %}
