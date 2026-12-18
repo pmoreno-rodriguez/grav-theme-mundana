@@ -5,9 +5,9 @@
 
 {% block stylesheets %}
     {# Bootstrap 4.6.2 #}
-    {% do assets.addCss('theme://assets/css/bootstrap' ~ compress, 12, {rel: 'stylesheet'}) %}
+    {% do assets.addCss('theme://assets/css/bootstrap' ~ compress, {priority: 12, rel: 'stylesheet'}) %}
     {# Theme Stylesheet #}
-    {% do assets.addCss('theme://assets/css/theme' ~ compress, 11, {rel: 'stylesheet'}) %}
+    {% do assets.addCss('theme://assets/css/theme' ~ compress, {priority: 11, rel: 'stylesheet'}) %}
     {# Font Awesome Icons #}
     {% if theme_var('font_awesome_local') %}
         {% do assets.addCSS('theme://assets/css/fontawesome-all.min.css', {rel: 'stylesheet'}) %}

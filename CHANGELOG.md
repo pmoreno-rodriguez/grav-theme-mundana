@@ -1,3 +1,12 @@
+# 2.4.1
+## 12/18/2026
+
+1.  [](#improved)
+    * Updated theme blueprints for strict YAML compatibility in Grav/Admin strict parsing mode.
+    * Updated base, date and asset-loading templates to align with latest theme behavior changes.
+2.  [](#bugfix)
+    * Fixed theme configuration and template edge cases detected during strict YAML and Twig compatibility updates.
+
 # 2.4.0
 ## 07/12/2026
  
