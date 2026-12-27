@@ -1,5 +1,8 @@
 ---
 title: 'Twig Primer'
+process:
+    markdown: true
+    twig: false
 media_order: 'blog6.jpg,blog6.webp,pedro_avataaars.webp'
 taxonomy:
     category:
