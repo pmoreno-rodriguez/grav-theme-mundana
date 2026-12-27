@@ -1,3 +1,9 @@
+# 2.4.2
+## 12/27/2026
+
+1.  [](#bugfix)
+    * Disabled Twig processing in demo posts containing Twig code samples to prevent template errors when rendering blog summaries.
+
 # 2.4.1
 ## 12/18/2026
 

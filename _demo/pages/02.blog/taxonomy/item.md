@@ -1,5 +1,8 @@
 ---
 title: Taxonomy
+process:
+    markdown: true
+    twig: false
 media_order: 'home.jpg,home.webp,pedro_avataaars.webp'
 taxonomy:
     category:
